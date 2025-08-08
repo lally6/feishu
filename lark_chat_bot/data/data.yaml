@@ -1,0 +1,15 @@
+Subsys:
+  # 马成远
+  cam_sdk: "i098e1zly"
+  display: "i098e1zly"
+  cvc: "hntabc5n2"
+  gpu: "i098e1zly"
+  # 王颖珊
+  codec: "i098e1zly"
+  # 雷佳
+  bootflow: "_nlltrcyt"
+  # 黄宏
+  hpc: "hntabc5n2"
+  # 默认负责人(肖雷)
+  default: "9dt25wunx"
+

@@ -1,0 +1,11 @@
+# 飞书开放平台SDK - 核心依赖
+lark-oapi>=1.4.20
+
+# HTTP请求库 - API调用必需
+requests>=2.28.0
+
+# YAML配置文件处理 - 读取data.yaml必需
+PyYAML>=6.0
+
+# 环境变量管理 - 可选，推荐使用
+python-dotenv>=1.0.0
